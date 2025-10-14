@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+.DS_Store
+
+# Builds
+dist/
+build/
+
+# Env files
+.env
+
+# Database (SQLite)
+*.db
+*.db-journal
+
+# Prisma
+backend/prisma/dev.db
+backend/prisma/migrations/
+
+# Logs
+*.log
+
+# Others
+frontend/.vite
